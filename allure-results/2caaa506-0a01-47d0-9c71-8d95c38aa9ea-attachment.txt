@@ -1,0 +1,1 @@
+{"id":1,"category":{"id":1,"name":"testCategory"},"name":"testName2","photoUrls":["https://test.com/test1.jpg","https://test.com/test2.jpg"],"tags":[{"id":3,"name":"testTag3"}],"status":"test2"}

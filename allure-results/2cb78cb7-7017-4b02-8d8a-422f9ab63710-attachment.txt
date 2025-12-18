@@ -1,0 +1,31 @@
+'POST https://petstore.swagger.io/v2/pet'
+200
+{'category': {'id': 1, 'name': 'testCategory'},
+ 'id': 1,
+ 'name': 'testName',
+ 'photoUrls': ['https://test.com/test1.jpg', 'https://test.com/test2.jpg'],
+ 'status': 'test',
+ 'tags': [{'id': 1, 'name': 'testTag1'}, {'id': 2, 'name': 'testTag2'}]}
+'**********'
+'GET https://petstore.swagger.io/v2/pet/1'
+200
+{'category': {'id': 1, 'name': 'testCategory'},
+ 'id': 1,
+ 'name': 'testName',
+ 'photoUrls': ['https://test.com/test1.jpg', 'https://test.com/test2.jpg'],
+ 'status': 'test',
+ 'tags': [{'id': 1, 'name': 'testTag1'}, {'id': 2, 'name': 'testTag2'}]}
+'**********'
+'PUT https://petstore.swagger.io/v2/pet'
+200
+{'category': {'id': 1, 'name': 'testCategory'},
+ 'id': 1,
+ 'name': 'testName2',
+ 'photoUrls': ['https://test.com/test1.jpg', 'https://test.com/test2.jpg'],
+ 'status': 'test2',
+ 'tags': [{'id': 3, 'name': 'testTag3'}]}
+'**********'
+'DELETE https://petstore.swagger.io/v2/pet/1'
+200
+{'code': 200, 'message': '1', 'type': 'unknown'}
+'**********'

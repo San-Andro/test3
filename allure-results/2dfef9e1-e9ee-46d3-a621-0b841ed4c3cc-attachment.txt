@@ -1,0 +1,23 @@
+'POST https://petstore.swagger.io/v2/user'
+200
+{'code': 200, 'message': '1', 'type': 'unknown'}
+'**********'
+'GET https://petstore.swagger.io/v2/user/student5'
+200
+{'email': 'test@test.com',
+ 'firstName': 'testName',
+ 'id': 1,
+ 'lastName': 'testLastName',
+ 'password': '12345',
+ 'phone': '+1 234 567 89 10',
+ 'userStatus': 1,
+ 'username': 'student5'}
+'**********'
+'PUT https://petstore.swagger.io/v2/user/student5'
+200
+{'code': 200, 'message': '1', 'type': 'unknown'}
+'**********'
+'DELETE https://petstore.swagger.io/v2/user/student5'
+200
+{'code': 200, 'message': 'student5', 'type': 'unknown'}
+'**********'
